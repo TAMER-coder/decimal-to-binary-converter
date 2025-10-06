@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="DecimalToBinary" version="1.0">
+  <circuit name="main">
+    <!-- Input Pins D0 to D9 -->
+    <comp lib="0" name="Pin" loc="(0,40)">
+      <a name="facing" val="east"/>
+      <a name="label" val="D0"/>
+    </comp>
+    <comp lib="0" name="Pin" loc="(0,80)">
+      <a name="facing" val="east"/>
+      <a name="label" val="D1"/>
+    </comp>
+    <comp lib="0" name="Pin" loc="(0,120)">
+      <a name="facing" val="east"/>
+      <a name="label" val="D2"/>
+    </comp>
+    <comp lib="0" name="Pin" loc="(0,160)">
+      <a name="facing" val="east"/>
+      <a name="label" val="D3"/>
+    </comp>
+    <comp lib="0" name="Pin" loc="(0,200)">
+      <a name="facing" val="east"/>
+      <a name="label" val="D4"/>
+    </comp>
+    <comp lib="0" name="Pin" loc="(0,240)">
+      <a name="facing" val="east"/>
+      <a name="label" val="D5"/>
+    </comp>
+    <comp lib="0" name="Pin" loc="(0,280)">
+      <a name="facing" val="east"/>
+      <a name="label" val="D6"/>
+    </comp>
+    <comp lib="0" name="Pin" loc="(0,320)">
+      <a name="facing" val="east"/>
+      <a name="label" val="D7"/>
+    </comp>
+    <comp lib="0" name="Pin" loc="(0,360)">
+      <a name="facing" val="east"/>
+      <a name="label" val="D8"/>
+    </comp>
+    <comp lib="0" name="Pin" loc="(0,400)">
+      <a name="facing" val="east"/>
+      <a name="label" val="D9"/>
+    </comp>
+
+    <!-- OR gates for B0 to B3 -->
+    <comp lib="2" name="OR Gate" loc="(200,80)">
+      <a name="numInputs" val="5"/>
+    </comp>
+    <comp lib="2" name="OR Gate" loc="(200,160)">
+      <a name="numInputs" val="4"/>
+    </comp>
+    <comp lib="2" name="OR Gate" loc="(200,240)">
+      <a name="numInputs" val="4"/>
+    </comp>
+    <comp lib="2" name="OR Gate" loc="(200,320)">
+      <a name="numInputs" val="2"/>
+    </comp>
+
+    <!-- Output pins B0 to B3 -->
+    <comp lib="0" name="Pin" loc="(320,80)">
+      <a name="facing" val="east"/>
+      <a name="output" val="true"/>
+      <a name="label" val="B0"/>
+    </comp>
+    <comp lib="0" name="Pin" loc="(320,160)">
+      <a name="facing" val="east"/>
+      <a name="output" val="true"/>
+      <a name="label" val="B1"/>
+    </comp>
+    <comp lib="0" name="Pin" loc="(320,240)">
+      <a name="facing" val="east"/>
+      <a name="output" val="true"/>
+      <a name="label" val="B2"/>
+    </comp>
+    <comp lib="0" name="Pin" loc="(320,320)">
+      <a name="facing" val="east"/>
+      <a name="output" val="true"/>
+      <a name="label" val="B3"/>
+    </comp>
+
+    <!-- Wires for OR gates -->
+    <wire from="(20,80)" to="(200,80)"/>
+    <wire from="(20,160)" to="(200,80)"/>
+    <wire from="(20,240)" to="(200,80)"/>
+    <wire from="(20,320)" to="(200,80)"/>
+    <wire from="(20,400)" to="(200,80)"/>
+    <wire from="(200,80)" to="(320,80)"/>
+
+    <wire from="(20,120)" to="(200,160)"/>
+    <wire from="(20,160)" to="(200,160)"/>
+    <wire from="(20,280)" to="(200,160)"/>
+    <wire from="(20,320)" to="(200,160)"/>
+    <wire from="(200,160)" to="(320,160)"/>
+
+    <wire from="(20,200)" to="(200,240)"/>
+    <wire from="(20,240)" to="(200,240)"/>
+    <wire from="(20,280)" to="(200,240)"/>
+    <wire from="(20,320)" to="(200,240)"/>
+    <wire from="(200,240)" to="(320,240)"/>
+
+    <wire from="(20,360)" to="(200,320)"/>
+    <wire from="(20,400)" to="(200,320)"/>
+    <wire from="(200,320)" to="(320,320)"/>
+  </circuit>
+</project>
